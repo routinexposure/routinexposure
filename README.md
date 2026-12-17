@@ -4,9 +4,9 @@
 
 ### I lead two in-house products at Diona, from requirements to launch and support.
 
-Diona is a cosmetics retail chain in Kazakhstan with more than 80 stores. I joined in early 2026 as a system administrator, moved into development, and now work as a Project Manager in Astana.
+Diona is a cosmetics retail chain in Kazakhstan with more than 80 stores. I joined in January 2026 as a system administrator, moved into development, and now work as a Project Manager in Astana.
 
-**[Portfolio and case study](https://otarbayev.zmlab.kz/)** (in Russian)
+**[Portfolio and case study](https://otarbayev.zmlab.kz/en/)** · **[Project documents](https://github.com/routinexposure/pm-templates)** · [CV (PDF)](https://otarbayev.zmlab.kz/madi-otarbayev-cv.pdf) · [На русском](https://otarbayev.zmlab.kz/)
 
 ## Projects
 
@@ -23,9 +23,11 @@ Diona is a cosmetics retail chain in Kazakhstan with more than 80 stores. I join
 
 ## What I do
 
+Sample [charter, schedule, risk register and budget](https://github.com/routinexposure/pm-templates) with live Excel formulas, based on this project.
+
 | Step | In the stock-count project |
 | :--- | :--- |
 | **Plan** | Described what stores need and agreed the switch with company management |
 | **Organize** | Kept the schedule, risks and budget in Excel, tasks in Bitrix24 |
 | **Build** | Developed the scanner app and its server. A 1C developer built the 1C side |
-| **Launch** | Ran a pilot, then rolled out to all stores with guides and a training course |
+| **Launch** | Ran a pilot, moved the system to a stronger server, then rolled out to all stores with guides and a training course |
