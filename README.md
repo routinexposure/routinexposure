@@ -2,13 +2,42 @@
   <img src="assets/header.svg" alt="Madi, Project Manager @ Diona" width="100%" />
 </p>
 
-I manage digital products at Diona in Astana. I started out as an iOS developer, so I speak the same language as the people building them.
+### I plan, build and launch software for Diona's stores and office.
+
+Diona is a cosmetics retail chain in Kazakhstan, and I work in its IT department in Astana. I started out as an iOS developer, so I can follow a product all the way from the first conversation to a working release.
+
+[Projects](#projects) · [Public code](#public-code) · [What I do](#what-i-do) · [Tools](#tools) · [Skills](#skills) · [Activity](#activity)
+
+## Projects
+
+<p>
+  <img src="assets/projects/diona-corp.svg" alt="Diona Corp: employee app for stores" width="410" />
+  <img src="assets/projects/diona-smarts.svg" alt="Diona Smarts: stock counts on handheld scanners" width="410" />
+</p>
+
+**Diona Corp** gives store employees one place for their shifts, timesheets, payslips, vacations, training and team chats. It runs on iOS and Android from one codebase.<br>
+`React Native` `Expo` `TypeScript` `Fastify` `PostgreSQL`
+
+**Diona Smarts** turns a handheld barcode scanner into a tool for stock counts and deliveries. Staff scan on the shop floor, and the results go straight to the accounting system (1C).<br>
+`Kotlin` `Jetpack Compose` `C#` `.NET`
+
+## Public code
+
+Most of my work belongs to the company, so its code is private. These two early projects are open:
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [Diona Academy](https://github.com/routinexposure/Diona-Academy) | Staff training on iOS, with progress tracking and search inside articles | Swift, SwiftUI, Firebase |
+| [Diona iOS App](https://github.com/routinexposure/Diona-IOS-App) | First version of the customer app, with a bonus card, offers and nearby stores | Swift, SwiftUI, Combine |
 
 ## What I do
 
-| Plan | Organize | Build | Ship |
-| :--- | :--- | :--- | :--- |
-| Turn an idea into a clear scope and priorities | Break the work into tasks and keep the board honest | Work with design and development day to day | Test, release and collect feedback |
+| Step | What it looks like |
+| :--- | :--- |
+| **Plan** | Talk to the people who will use it, then agree on scope and priorities |
+| **Organize** | Break the work into tasks and keep the board honest |
+| **Build** | Design and develop, and show progress early |
+| **Ship** | Test, release, collect feedback and improve |
 
 ## Tools
 
