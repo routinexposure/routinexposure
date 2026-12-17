@@ -23,7 +23,7 @@ Diona is a cosmetics retail chain in Kazakhstan with more than 80 stores. I join
 
 ## What I do
 
-Sample [charter, schedule, risk register and budget](https://github.com/routinexposure/pm-templates) with live Excel formulas, based on this project.
+General samples of my project documents: [charter, schedule and risk register](https://github.com/routinexposure/pm-templates).
 
 | Step | In the stock-count project |
 | :--- | :--- |
