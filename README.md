@@ -6,7 +6,7 @@
 
 Diona is a cosmetics retail chain in Kazakhstan, and I work in its IT department in Astana. I started out as an iOS developer, so I can follow a product all the way from the first conversation to a working release.
 
-[Projects](#projects) · [Public code](#public-code) · [What I do](#what-i-do) · [Tools](#tools) · [Skills](#skills) · [Activity](#activity)
+[Projects](#projects) · [What I do](#what-i-do) · [Tools](#tools) · [Skills](#skills) · [Activity](#activity)
 
 ## Projects
 
@@ -20,15 +20,6 @@ Diona is a cosmetics retail chain in Kazakhstan, and I work in its IT department
 
 **Diona Smarts** turns a handheld barcode scanner into a tool for stock counts and deliveries. Staff scan on the shop floor, and the results go straight to the accounting system (1C).<br>
 `Kotlin` `Jetpack Compose` `C#` `.NET`
-
-## Public code
-
-Most of my work belongs to the company, so its code is private. These two early projects are open:
-
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| [Diona Academy](https://github.com/routinexposure/Diona-Academy) | Staff training on iOS, with progress tracking and search inside articles | Swift, SwiftUI, Firebase |
-| [Diona iOS App](https://github.com/routinexposure/Diona-IOS-App) | First version of the customer app, with a bonus card, offers and nearby stores | Swift, SwiftUI, Combine |
 
 ## What I do
 
